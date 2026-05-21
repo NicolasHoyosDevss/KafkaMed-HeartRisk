@@ -1,0 +1,14 @@
+# Normalize text files across Windows/macOS/Linux
+* text=auto
+
+# Keep model artifacts and datasets as binary where appropriate
+*.joblib binary
+*.pkl binary
+*.pickle binary
+*.pbix binary
+*.pbit binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
